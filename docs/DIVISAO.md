@@ -5,10 +5,10 @@ O esqueleto de cada serviço já tem `/health`, uma rota de exemplo, banco JSON 
 
 | | Dono | Pasta | Porta |
 |---|---|---|---|
-| Pessoa 1 | ______ | `clientes/` + `scripts/` | 3001 |
-| Pessoa 2 | ______ | `estoque/` | 3002 |
-| Pessoa 3 | ______ | `pedidos/` (inclui `pedidos/src/lib/http.js`) | 3003 |
-| Pessoa 4 | ______ | `notificacoes/` + `mosquitto/` + `docs/` | 3004 / 1883 |
+| Pessoa 1 | Leticia | `clientes/` + `scripts/` | 3001 |
+| Pessoa 2 | Livia | `estoque/` | 3002 |
+| Pessoa 3 | Maria Fernanda | `pedidos/` (inclui `pedidos/src/lib/http.js`) | 3003 |
+| Pessoa 4 | Lenisa | `notificacoes/` + `mosquitto/` + `docs/` | 3004 / 1883 |
 
 ## Tarefas por pessoa
 
@@ -36,8 +36,8 @@ O esqueleto de cada serviço já tem `/health`, uma rota de exemplo, banco JSON 
 - [ ] Relatório: escrever a seção do serviço Pedidos (fluxo, desfazer baixas, tratamento de falhas)
 
 ### Pessoa 4 — Notificações + MQTT + documentação
-- [ ] Notificações: salvar a notificação ao receber a mensagem ("e-mail" simulado) e `GET /notificacoes`
-- [ ] Testar entrega com Notificações fora do ar (`clean:false` + qos 1 já configurados)
+- [x] Notificações: salvar a notificação ao receber a mensagem ("e-mail" simulado) e `GET /notificacoes`
+- [x] Testar entrega com Notificações fora do ar (`clean:false` + qos 1 já configurados)
 - [ ] Revisar `docker-compose.yml` e `mosquitto.conf`
 - [ ] `README.md` final e diagrama de arquitetura
 - [ ] Relatório/slides: montar o documento final juntando as seções de cada pessoa; escrever a seção de Notificações/MQTT e a introdução
