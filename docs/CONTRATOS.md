@@ -69,8 +69,10 @@ Se o MQTT falhar depois de gravar, o pedido continua válido (apenas logar o err
 ```
 
 ## Notificações (3004)
-Assina `loja/pedidos/#` e registra: `{id, pedidoId, para, assunto, mensagem, criadoEm}` ("e-mail" simulado).
+Assina `loja/pedidos/#` e registra: `{id, pedidoId, para, assunto, mensagem, lida, criadoEm}` ("e-mail" simulado, com trava de idempotência por `pedidoId`).
 
 | Rota | Resposta |
 |---|---|
-| `GET /notificacoes` | `200 [notificacao]` |
+| `GET /notificacoes` | `200 [notificacao]` (aceita filtros `?lida=true\|false`, `?pedidoId=1`, `?para=email`) |
+| `GET /notificacoes/:id` | `200 notificacao` · `404 NOTIFICACAO_NAO_ENCONTRADA` |
+| `PATCH /notificacoes/:id/lida` | `200 notificacao` (atualizada com `lida: true`) · `404 NOTIFICACAO_NAO_ENCONTRADA` |
