@@ -33,4 +33,3 @@ docker compose start estoque     # volta ao normal
 
 ## Documentação
 - `docs/CONTRATOS.md` — rotas, erros, tópicos MQTT e payloads (**leitura obrigatória**)
-- `docs/DIVISAO.md` — quem faz o quê e cronograma
