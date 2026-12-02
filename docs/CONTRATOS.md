@@ -1,6 +1,4 @@
-# Contratos (NÃO mudar sem avisar o grupo)
-
-Se precisar alterar algo aqui, avise no grupo ANTES — outros serviços dependem disso.
+# Contratos
 
 ## Portas
 | Serviço | Porta | Dono |
