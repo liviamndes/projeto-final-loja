@@ -35,8 +35,8 @@ app.get('/produtos', (req, res) => {
 
 // Cadastro de novo produto
 app.post('/produtos', (req, res) => {
-  if(typeof req.body?.nome === 'string' && req.body.nome.trim() !== '' && typeof req.body.preco === 'number' &&
-    req.body.preco > 0 && typeof req.body.quantidade === 'number' && req.body.quantidade >= 0) {
+  if(typeof req.body?.nome == 'string' && req.body.nome.trim() != '' && typeof req.body.preco == 'number' &&
+    req.body.preco > 0 && typeof req.body.quantidade == 'number' && req.body.quantidade >= 0) {
     const estoque = db.ler();
     const id = estoque.length + 1;
     const novoProduto = {id: id, nome: req.body.nome, descricao: req.body.descricao, 
